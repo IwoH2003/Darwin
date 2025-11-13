@@ -1,0 +1,90 @@
+\hypertarget{_nag_xC5_x82_xC3_xB3wek_8h}{}\doxysection{C\+:/\+Users/\+Iwo/\+One\+Drive/\+Desktop/55ce7b8f-\/gr04-\/repo/projekt/\+Darwin/\+Darwin/\+Nagłówek.h File Reference}
+\label{_nag_xC5_x82_xC3_xB3wek_8h}\index{C:/Users/Iwo/OneDrive/Desktop/55ce7b8f-\/gr04-\/repo/projekt/Darwin/Darwin/Nagłówek.h@{C:/Users/Iwo/OneDrive/Desktop/55ce7b8f-\/gr04-\/repo/projekt/Darwin/Darwin/Nagłówek.h}}
+{\ttfamily \#include $<$iostream$>$}\newline
+{\ttfamily \#include $<$random$>$}\newline
+{\ttfamily \#include $<$chrono$>$}\newline
+{\ttfamily \#include $<$cmath$>$}\newline
+{\ttfamily \#include $<$vector$>$}\newline
+{\ttfamily \#include $<$fstream$>$}\newline
+{\ttfamily \#include $<$sstream$>$}\newline
+{\ttfamily \#include $<$string$>$}\newline
+\doxysubsection*{Functions}
+\begin{DoxyCompactItemize}
+\item 
+std\+::vector$<$ std\+::vector$<$ int $>$ $>$ \mbox{\hyperlink{_nag_xC5_x82_xC3_xB3wek_8h_a56389de6b8b1a1b91de4d6a6f75f3f9c}{odczytaj\+\_\+plik}} (const std\+::string \&nazwa\+\_\+pliku)
+\item 
+double \mbox{\hyperlink{_nag_xC5_x82_xC3_xB3wek_8h_aac8a54db7ecb82dab011682f567b1576}{funkcja\+\_\+dopasowania}} (std\+::vector$<$ int $>$ osobnikint)
+\item 
+void \mbox{\hyperlink{_nag_xC5_x82_xC3_xB3wek_8h_a8843bdec5fe634de48816d2f60e98c44}{zapisz\+\_\+plik}} (const std\+::string \&nazwa\+\_\+pliku, std\+::vector$<$ std\+::vector$<$ int $>$ $>$ populacja)
+\item 
+std\+::vector$<$ std\+::vector$<$ int $>$ $>$ \mbox{\hyperlink{_nag_xC5_x82_xC3_xB3wek_8h_a2fb67958091bb5c05487ee7e5079c46b}{symulacja}} (std\+::vector$<$ std\+::vector$<$ int $>$ $>$ \&odczytany\+\_\+plik, int \&p, int \&k, double \&w, double \&r)
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Function Documentation}
+\mbox{\Hypertarget{_nag_xC5_x82_xC3_xB3wek_8h_aac8a54db7ecb82dab011682f567b1576}\label{_nag_xC5_x82_xC3_xB3wek_8h_aac8a54db7ecb82dab011682f567b1576}} 
+\index{Nagłówek.h@{Nagłówek.h}!funkcja\_dopasowania@{funkcja\_dopasowania}}
+\index{funkcja\_dopasowania@{funkcja\_dopasowania}!Nagłówek.h@{Nagłówek.h}}
+\doxysubsubsection{\texorpdfstring{funkcja\_dopasowania()}{funkcja\_dopasowania()}}
+{\footnotesize\ttfamily double funkcja\+\_\+dopasowania (\begin{DoxyParamCaption}\item[{std\+::vector$<$ int $>$}]{osobnikint }\end{DoxyParamCaption})}
+
+Funkcja funkcja dopasowania sluzy do obliczenia wartosci dopasowania osobnika do spoleczenstwa 
+\begin{DoxyParams}{Parameters}
+{\em osobnikint} & oznacza osobnika, dla ktorego sprawdzana jest funkcja dopasowania \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+zwraca wartosc funkcji dopasowania w postaci double 
+\end{DoxyReturn}
+\mbox{\Hypertarget{_nag_xC5_x82_xC3_xB3wek_8h_a56389de6b8b1a1b91de4d6a6f75f3f9c}\label{_nag_xC5_x82_xC3_xB3wek_8h_a56389de6b8b1a1b91de4d6a6f75f3f9c}} 
+\index{Nagłówek.h@{Nagłówek.h}!odczytaj\_plik@{odczytaj\_plik}}
+\index{odczytaj\_plik@{odczytaj\_plik}!Nagłówek.h@{Nagłówek.h}}
+\doxysubsubsection{\texorpdfstring{odczytaj\_plik()}{odczytaj\_plik()}}
+{\footnotesize\ttfamily std\+::vector$<$ std\+::vector$<$ int $>$ $>$ odczytaj\+\_\+plik (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{nazwa\+\_\+pliku }\end{DoxyParamCaption})}
+
+Funkcja odczytaj\+\_\+plik sluzy do odczytania osobnikow z pliku 
+\begin{DoxyParams}{Parameters}
+{\em nazwa\+\_\+pliku} & oznacza nazwe pliku do odczytanie \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+zwraca odczytany plik w potaci wektora wektorow 
+\end{DoxyReturn}
+\mbox{\Hypertarget{_nag_xC5_x82_xC3_xB3wek_8h_a2fb67958091bb5c05487ee7e5079c46b}\label{_nag_xC5_x82_xC3_xB3wek_8h_a2fb67958091bb5c05487ee7e5079c46b}} 
+\index{Nagłówek.h@{Nagłówek.h}!symulacja@{symulacja}}
+\index{symulacja@{symulacja}!Nagłówek.h@{Nagłówek.h}}
+\doxysubsubsection{\texorpdfstring{symulacja()}{symulacja()}}
+{\footnotesize\ttfamily std\+::vector$<$ std\+::vector$<$ int $>$ $>$ symulacja (\begin{DoxyParamCaption}\item[{std\+::vector$<$ std\+::vector$<$ int $>$ $>$ \&}]{odczytany\+\_\+plik,  }\item[{int \&}]{p,  }\item[{int \&}]{k,  }\item[{double \&}]{w,  }\item[{double \&}]{r }\end{DoxyParamCaption})}
+
+Funkcja symulacja dana liczbe razy (parmetr p) losuje dwoch osobnikow i krzyzuje ich dana liczbe razy (parametr k) oraz porownuje funkcje dopasowania wszystkich osobnikow z wskaznikami wymierania (parametr w) i rozmnazania (parametr r) 
+\begin{DoxyParams}{Parameters}
+{\em odczytany\+\_\+plik} & oznacza populacje w postaci wektora wektorow \\
+\hline
+{\em p} & oznacza przekazana przez uzytkownika liczbe pokolen symulacji \\
+\hline
+{\em k} & oznacza przekazana przez uzytkownika liczbe krzyzowan w jednym pokoleniu \\
+\hline
+{\em w} & oznacza przekazana przez uzytkownika wartosc wskaznika wymierania \\
+\hline
+{\em r} & oznacza przekazana przez uzytkownika wartosc wskaznika rozmnazania \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+zwraca postac populacji w formie wektora wektorow 
+\end{DoxyReturn}
+\mbox{\Hypertarget{_nag_xC5_x82_xC3_xB3wek_8h_a8843bdec5fe634de48816d2f60e98c44}\label{_nag_xC5_x82_xC3_xB3wek_8h_a8843bdec5fe634de48816d2f60e98c44}} 
+\index{Nagłówek.h@{Nagłówek.h}!zapisz\_plik@{zapisz\_plik}}
+\index{zapisz\_plik@{zapisz\_plik}!Nagłówek.h@{Nagłówek.h}}
+\doxysubsubsection{\texorpdfstring{zapisz\_plik()}{zapisz\_plik()}}
+{\footnotesize\ttfamily void zapisz\+\_\+plik (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{nazwa\+\_\+pliku,  }\item[{std\+::vector$<$ std\+::vector$<$ int $>$ $>$}]{populacja }\end{DoxyParamCaption})}
+
+Funkcja zapisz\+\_\+plik sluzy do zapisania populacji w pliku docelowym 
+\begin{DoxyParams}{Parameters}
+{\em nazwa\+\_\+pliku} & oznacza nazwe pliku do zapisania \\
+\hline
+{\em populacja} & oznacza populacje postaci wektora wektorow do zapisania \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+nie zwraca niczego 
+\end{DoxyReturn}

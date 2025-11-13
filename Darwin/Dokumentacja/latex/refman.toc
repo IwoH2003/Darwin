@@ -1,0 +1,18 @@
+\@ifundefined {etoctocstyle}{\let \etoc@startlocaltoc \@gobble \let \etoc@settocdepth \@gobble \let \etoc@depthtag \@gobble \let \etoc@setlocaltop \@gobble }{}
+\contentsline {chapter}{\numberline {1}File Index}{1}{chapter.1}%
+\contentsline {section}{\numberline {1.1}File List}{1}{section.1.1}%
+\contentsline {chapter}{\numberline {2}File Documentation}{3}{chapter.2}%
+\contentsline {section}{\numberline {2.1}C\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}:/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Users/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Iwo/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}One\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Drive/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Desktop/55ce7b8f-\/gr04-\/repo/projekt/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Darwin/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Darwin/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Darwin.cpp File Reference}{3}{section.2.1}%
+\contentsline {section}{\numberline {2.2}C\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}:/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Users/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Iwo/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}One\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Drive/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Desktop/55ce7b8f-\/gr04-\/repo/projekt/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Darwin/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Darwin/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Funkcje.cpp File Reference}{3}{section.2.2}%
+\contentsline {subsection}{\numberline {2.2.1}Function Documentation}{3}{subsection.2.2.1}%
+\contentsline {subsubsection}{\numberline {2.2.1.1}funkcja\_dopasowania()}{3}{subsubsection.2.2.1.1}%
+\contentsline {subsubsection}{\numberline {2.2.1.2}odczytaj\_plik()}{4}{subsubsection.2.2.1.2}%
+\contentsline {subsubsection}{\numberline {2.2.1.3}symulacja()}{4}{subsubsection.2.2.1.3}%
+\contentsline {subsubsection}{\numberline {2.2.1.4}zapisz\_plik()}{5}{subsubsection.2.2.1.4}%
+\contentsline {section}{\numberline {2.3}C\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}:/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Users/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Iwo/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}One\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Drive/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Desktop/55ce7b8f-\/gr04-\/repo/projekt/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Darwin/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Darwin/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Nagłówek.h File Reference}{5}{section.2.3}%
+\contentsline {subsection}{\numberline {2.3.1}Function Documentation}{5}{subsection.2.3.1}%
+\contentsline {subsubsection}{\numberline {2.3.1.1}funkcja\_dopasowania()}{6}{subsubsection.2.3.1.1}%
+\contentsline {subsubsection}{\numberline {2.3.1.2}odczytaj\_plik()}{6}{subsubsection.2.3.1.2}%
+\contentsline {subsubsection}{\numberline {2.3.1.3}symulacja()}{6}{subsubsection.2.3.1.3}%
+\contentsline {subsubsection}{\numberline {2.3.1.4}zapisz\_plik()}{7}{subsubsection.2.3.1.4}%
+\contentsline {section}{\numberline {2.4}Nagłówek.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}h}{7}{section.2.4}%
